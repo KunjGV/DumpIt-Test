@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
-    <description>This is a dumpit testing permission set group.</description>
-    <hasActivationRequired>false</hasActivationRequired>
-    <label>Demo PSG</label>
-    <permissionSets>Demo_Set</permissionSets>
-    <permissionSets>Task_Object_Permissions</permissionSets>
-    <status>Updated</status>
-</PermissionSetGroup>
